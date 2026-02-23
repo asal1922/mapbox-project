@@ -1,20 +1,18 @@
+//react-lib//
 import { MdLocationOn } from "react-icons/md";
+
+//store//
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 import { setShowSuggestions, setSelectedMode } from "@/store/slices/uiSlice";
 
-type Props = {
-  staticResults: {
-    id: number;
-    title: string;
-    subtitle: string;
-  }[];
-  setValue: any;
-};
+//types//
+import { SuggestionsProps } from "./types/routing.type";
+
 
 const Suggestions = ({
   staticResults,
   setValue,
-}: Props) => {
+}: SuggestionsProps) => {
   const dispatch = useAppDispatch();
 
   const { showSuggestions, activeInput } = useAppSelector((state) => state.ui);

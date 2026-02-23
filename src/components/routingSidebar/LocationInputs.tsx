@@ -1,24 +1,12 @@
-type Props = {
-  register: any;
-  origin?: string;
-  destination?: string;
-  setValue: any;
-  setSelectedMode: (mode: "origin" | "destination" | null) => void;
-  removeByType: (type: "origin" | "destination") => void;
-  setShowSuggestions: (v: boolean) => void;
-  setActiveInput: (v: "origin" | "destination" | null) => void;
-};
+import { LocationProps } from "./types/routing.type";
+
 
 const LocationInputs = ({
   register,
-  origin,
-  destination,
-  setValue,
   setSelectedMode,
-  removeByType,
   setShowSuggestions,
   setActiveInput,
-}: Props) => {
+}: LocationProps) => {
   return (
     <div className="w-[94%] bg-white border rounded-lg shadow mx-2 px-4 py-2 relative">
       <div className="flex items-center gap-3 pb-3 relative">

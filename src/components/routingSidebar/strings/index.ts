@@ -8,12 +8,12 @@ export const TIME_MODES = [
   { value: "arrival", label: "زمان رسیدن" },
   { value: "departure", label: "زمان حرکت" },
 ];
-export const TRANSPORT_OPTIONS= [
-  { id: "motor", icon: "motorcycle", label: "موتور" },
-  { id: "bike", icon: "bicycle", label: "دوچرخه" },
-  { id: "walk", icon: "walking", label: "پیاده" },
-  { id: "bus", icon: "bus", label: "همگانی" },
+export const TRANSPORT_OPTIONS = [
   { id: "car", icon: "car", label: "خودرو" },
+  { id: "bus", icon: "bus", label: "همگانی" },
+  { id: "walk", icon: "walking", label: "پیاده" },
+  { id: "bike", icon: "bicycle", label: "دوچرخه" },
+  { id: "motor", icon: "motorcycle", label: "موتور" },
 ];
 export const SAVED_LOCATIONS = [
   {
