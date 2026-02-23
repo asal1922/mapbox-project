@@ -1,7 +1,14 @@
+//type//
 import { IconNameType } from "@/types/icons";
+
+//common//
 import IconShape from "../common/icon";
+
+//store//
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 import { setTransport } from "@/store/slices/uiSlice";
+
+//string//
 import {TRANSPORT_OPTIONS } from "./strings";
 
 

@@ -1,5 +1,8 @@
+//store//
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 import { setTimeMode } from "@/store/slices/uiSlice";
+
+//string//
 import { TIME_MODES } from "./strings";
 
 const TimeToggle = () => {
