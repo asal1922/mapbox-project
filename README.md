@@ -1,3 +1,4 @@
+Built a map navigation simulator inspired by Neshan Maps using React, Redux Toolkit, TypeScript, Mapbox GL, Tailwind CSS, and React Query. Features include searching for locations, setting origin and destination with draggable markers, selecting a transport mode (car, motorcycle, bicycle, walking, transit), and calculating routes using the Mapbox Directions API — with real-time route updates and alternative route suggestions.
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
