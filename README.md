@@ -34,3 +34,18 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Tech Stack
+- **React** + **TypeScript**
+- **Redux Toolkit** — global state management
+- **Mapbox GL JS** — interactive map and routing via Directions API
+- **React Query** — async data fetching and caching
+- **Tailwind CSS** — styling
+
+## Features
+- Search for locations with autocomplete
+- Set origin and destination via search, map click, or draggable markers
+- Select transport mode (car, motorcycle, bicycle, walking, transit)
+- Route calculation using Mapbox Directions API
+- Alternative route suggestions
+- Reverse geocoding on marker drag
